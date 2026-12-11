@@ -1,0 +1,7 @@
+package com.wiremit.transfers.repositories;
+
+import com.wiremit.transfers.Recipient;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+public interface RecipientRepository extends JpaRepository<Recipient, Long> {
+}
